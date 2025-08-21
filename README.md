@@ -19,11 +19,7 @@ This project allows users to easily **add, mark as complete, and delete tasks**,
 - **CSS3** – Styling & Animations  
 - **JavaScript (ES6)** – Functionality  
 
----
-
-## 📷 Screenshot  
-![Todo App Preview](screenshot.png)  
-*(Add your screenshot here after running the app)*  
+  
 
 ---
 
